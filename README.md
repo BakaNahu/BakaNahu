@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Cupimon.png" width="90" alt="Cupimon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Cupimon</h3>
-      <sub><b>Nivel:</b> Baby II</sub><br>
-      <sub><b>Tipo:</b> Small Angel</sub><br>
-      <sub><b>Atributo:</b> ???</sub>
+      <img src="https://digi-api.com/images/digimon/w/Bakumon.png" width="90" alt="Bakumon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Bakumon</h3>
+      <sub><b>Nivel:</b> Child</sub><br>
+      <sub><b>Tipo:</b> Holy Beast</sub><br>
+      <sub><b>Atributo:</b> Vaccine</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Nanomon.png" width="90" alt="Nanomon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Nanomon</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Machine</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Chaos_Dukemon_Core.png" width="90" alt="Chaos Dukemon Core"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Chaos Dukemon Core</h3>
+      <img src="https://digi-api.com/images/digimon/w/War_Greymon.png" width="90" alt="War Greymon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">War Greymon</h3>
       <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Dark Knight</sub><br>
-      <sub><b>Atributo:</b> ???</sub>
+      <sub><b>Tipo:</b> Warrior</sub><br>
+      <sub><b>Atributo:</b> Vaccine</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Frogmon.png" width="90" alt="Frogmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Frogmon</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Mutation</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
 </table>
