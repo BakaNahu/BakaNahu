@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Chronomon_Destroy_Mode.png" width="90" alt="Chronomon Destroy Mode"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Chronomon Destroy Mode</h3>
+      <img src="https://digi-api.com/images/digimon/w/Soulmon.png" width="90" alt="Soulmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Soulmon</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Ghost</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Tactimon.png" width="90" alt="Tactimon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Tactimon</h3>
       <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> ???</sub><br>
-      <sub><b>Atributo:</b> ???</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Pukamon.png" width="90" alt="Pukamon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Pukamon</h3>
-      <sub><b>Nivel:</b> Baby II</sub><br>
-      <sub><b>Tipo:</b> Lesser</sub><br>
+      <sub><b>Tipo:</b> Demon Man</sub><br>
       <sub><b>Atributo:</b> Data</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Pumpmon.png" width="90" alt="Pumpmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Pumpmon</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Puppet</sub><br>
-      <sub><b>Atributo:</b> Data</sub>
+      <img src="https://digi-api.com/images/digimon/w/Marsmon.png" width="90" alt="Marsmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Marsmon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> God Man</sub><br>
+      <sub><b>Atributo:</b> Vaccine</sub>
     </td>
   </tr>
 </table>
