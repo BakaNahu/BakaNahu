@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Soulmon.png" width="90" alt="Soulmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Soulmon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Holsmon.png" width="90" alt="Holsmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Holsmon</h3>
       <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Ghost</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Tactimon.png" width="90" alt="Tactimon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Tactimon</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Demon Man</sub><br>
+      <sub><b>Tipo:</b> Beast</sub><br>
       <sub><b>Atributo:</b> Data</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Marsmon.png" width="90" alt="Marsmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Marsmon</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> God Man</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
+      <img src="https://digi-api.com/images/digimon/w/Pickmons_Slingshot.png" width="90" alt="Pickmons Slingshot"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Pickmons Slingshot</h3>
+      <sub><b>Nivel:</b> ???</sub><br>
+      <sub><b>Tipo:</b> ???</sub><br>
+      <sub><b>Atributo:</b> ???</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Volcdramon.png" width="90" alt="Volcdramon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Volcdramon</h3>
+      <sub><b>Nivel:</b> Perfect</sub><br>
+      <sub><b>Tipo:</b> Dragon</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
 </table>
