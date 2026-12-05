@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Ofanimon.png" width="90" alt="Ofanimon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Ofanimon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Metamormon.png" width="90" alt="Metamormon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Metamormon</h3>
       <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Ophan</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
+      <sub><b>Tipo:</b> Mutation</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Revolmon.png" width="90" alt="Revolmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Revolmon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Golemon.png" width="90" alt="Golemon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Golemon</h3>
       <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Mutation</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
+      <sub><b>Tipo:</b> Mineral</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Superstarmon.png" width="90" alt="Superstarmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Superstarmon</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Mutation</sub><br>
-      <sub><b>Atributo:</b> Data</sub>
+      <img src="https://digi-api.com/images/digimon/w/Sealsdramon.png" width="90" alt="Sealsdramon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Sealsdramon</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Cyborg</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
     </td>
   </tr>
 </table>
