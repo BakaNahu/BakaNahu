@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Metamormon.png" width="90" alt="Metamormon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Metamormon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Metal_Garurumon.png" width="90" alt="Metal Garurumon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Metal Garurumon</h3>
       <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Mutation</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Golemon.png" width="90" alt="Golemon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Golemon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Mineral</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Sealsdramon.png" width="90" alt="Sealsdramon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Sealsdramon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
       <sub><b>Tipo:</b> Cyborg</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
+      <sub><b>Atributo:</b> Data</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Magnamon.png" width="90" alt="Magnamon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Magnamon</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Holy Knight</sub><br>
+      <sub><b>Atributo:</b> Vaccine</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Strabimon.png" width="90" alt="Strabimon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Strabimon</h3>
+      <sub><b>Nivel:</b> Child</sub><br>
+      <sub><b>Tipo:</b> Demon Man</sub><br>
+      <sub><b>Atributo:</b> Variable</sub>
     </td>
   </tr>
 </table>
