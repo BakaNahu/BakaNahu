@@ -58,24 +58,24 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/DORUguremon.png" width="90" alt="DORUguremon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">DORUguremon</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Beast Dragon</sub><br>
-      <sub><b>Atributo:</b> Data</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Karatenmon.png" width="90" alt="Karatenmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Karatenmon</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Demon Man</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Searchmon.png" width="90" alt="Searchmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Searchmon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Gladimon.png" width="90" alt="Gladimon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Gladimon</h3>
       <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Insect</sub><br>
+      <sub><b>Tipo:</b> Warrior</sub><br>
+      <sub><b>Atributo:</b> Vaccine</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Shoutmon_X5.png" width="90" alt="Shoutmon X5"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Shoutmon X5</h3>
+      <sub><b>Nivel:</b> Perfect</sub><br>
+      <sub><b>Tipo:</b> Composite</sub><br>
+      <sub><b>Atributo:</b> Unknown</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Mermaimon.png" width="90" alt="Mermaimon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Mermaimon</h3>
+      <sub><b>Nivel:</b> Perfect</sub><br>
+      <sub><b>Tipo:</b> Aquatic Beast Man</sub><br>
       <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
