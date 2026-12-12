@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Metal_Piranimon.png" width="90" alt="Metal Piranimon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Metal Piranimon</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Aquatic</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Swimmon.png" width="90" alt="Swimmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Swimmon</h3>
-      <sub><b>Nivel:</b> Child</sub><br>
-      <sub><b>Tipo:</b> Tropical Fish</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Alphamon.png" width="90" alt="Alphamon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Alphamon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Sleipmon(Burst_Mode).png" width="90" alt="Sleipmon(Burst Mode)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Sleipmon(Burst Mode)</h3>
       <sub><b>Nivel:</b> Ultimate</sub><br>
       <sub><b>Tipo:</b> Holy Knight</sub><br>
       <sub><b>Atributo:</b> Vaccine</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Choromon.png" width="90" alt="Choromon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Choromon</h3>
+      <sub><b>Nivel:</b> Baby I</sub><br>
+      <sub><b>Tipo:</b> Machine</sub><br>
+      <sub><b>Atributo:</b> Free</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Zurumon.png" width="90" alt="Zurumon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Zurumon</h3>
+      <sub><b>Nivel:</b> Baby I</sub><br>
+      <sub><b>Tipo:</b> Slime</sub><br>
+      <sub><b>Atributo:</b> Free</sub>
     </td>
   </tr>
 </table>
