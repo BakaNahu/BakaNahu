@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Shine_Greymon(Burst_Mode).png" width="90" alt="Shine Greymon(Burst Mode)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Shine Greymon(Burst Mode)</h3>
+      <img src="https://digi-api.com/images/digimon/w/Pharaohmon.png" width="90" alt="Pharaohmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Pharaohmon</h3>
       <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Light Dragon</sub><br>
+      <sub><b>Tipo:</b> Demon Man</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Black_Saint_Galgomon.png" width="90" alt="Black Saint Galgomon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Black Saint Galgomon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Machine</sub><br>
       <sub><b>Atributo:</b> Vaccine</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Black_Gaogamon.png" width="90" alt="Black Gaogamon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Black Gaogamon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Beast</sub><br>
-      <sub><b>Atributo:</b> Data</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Punimon.png" width="90" alt="Punimon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Punimon</h3>
-      <sub><b>Nivel:</b> Baby I</sub><br>
-      <sub><b>Tipo:</b> Slime</sub><br>
-      <sub><b>Atributo:</b> Free</sub>
+      <img src="https://digi-api.com/images/digimon/w/EBEmon_(X-Antibody).png" width="90" alt="EBEmon (X-Antibody)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">EBEmon (X-Antibody)</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Cyborg</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
     </td>
   </tr>
 </table>
