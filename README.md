@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Pharaohmon.png" width="90" alt="Pharaohmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Pharaohmon</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Goburimon.png" width="90" alt="Goburimon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Goburimon</h3>
+      <sub><b>Nivel:</b> Child</sub><br>
+      <sub><b>Tipo:</b> Oni</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Astamon.png" width="90" alt="Astamon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Astamon</h3>
+      <sub><b>Nivel:</b> Perfect</sub><br>
       <sub><b>Tipo:</b> Demon Man</sub><br>
       <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Black_Saint_Galgomon.png" width="90" alt="Black Saint Galgomon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Black Saint Galgomon</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Machine</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/EBEmon_(X-Antibody).png" width="90" alt="EBEmon (X-Antibody)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">EBEmon (X-Antibody)</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Cyborg</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
+      <img src="https://digi-api.com/images/digimon/w/Cardmon_R1.png" width="90" alt="Cardmon R1"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Cardmon R1</h3>
+      <sub><b>Nivel:</b> Perfect</sub><br>
+      <sub><b>Tipo:</b> Card</sub><br>
+      <sub><b>Atributo:</b> ???</sub>
     </td>
   </tr>
 </table>
