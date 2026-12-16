@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Goburimon.png" width="90" alt="Goburimon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Goburimon</h3>
-      <sub><b>Nivel:</b> Child</sub><br>
-      <sub><b>Tipo:</b> Oni</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Cherubimon_(Virtue).png" width="90" alt="Cherubimon (Virtue)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Cherubimon (Virtue)</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Cherub</sub><br>
+      <sub><b>Atributo:</b> Vaccine</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Bagramon.png" width="90" alt="Bagramon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Bagramon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Demon Lord</sub><br>
       <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Astamon.png" width="90" alt="Astamon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Astamon</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Demon Man</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Cardmon_R1.png" width="90" alt="Cardmon R1"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Cardmon R1</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Card</sub><br>
-      <sub><b>Atributo:</b> ???</sub>
+      <img src="https://digi-api.com/images/digimon/w/Justimon(Accel_Arm).png" width="90" alt="Justimon(Accel Arm)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Justimon(Accel Arm)</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Cyborg</sub><br>
+      <sub><b>Atributo:</b> Vaccine</sub>
     </td>
   </tr>
 </table>
