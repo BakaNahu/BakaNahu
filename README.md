@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Algomon_(Perfect).png" width="90" alt="Algomon (Perfect)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Algomon (Perfect)</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Mutation</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Petaldramon.png" width="90" alt="Petaldramon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Petaldramon</h3>
+      <sub><b>Nivel:</b> Hybrid</sub><br>
+      <sub><b>Tipo:</b> Plant</sub><br>
+      <sub><b>Atributo:</b> Variable</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Metal_Garurumon_(Black).png" width="90" alt="Metal Garurumon (Black)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Metal Garurumon (Black)</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Cyborg</sub><br>
       <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Porcupamon.png" width="90" alt="Porcupamon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Porcupamon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Thunderbirmon.png" width="90" alt="Thunderbirmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Thunderbirmon</h3>
       <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Puppet</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Ice_Devimon.png" width="90" alt="Ice Devimon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Ice Devimon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Fallen Angel</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
+      <sub><b>Tipo:</b> Giant Bird</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
 </table>
