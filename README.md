@@ -58,24 +58,24 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Grandis_Kuwagamon.png" width="90" alt="Grandis Kuwagamon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Grandis Kuwagamon</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Insect</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Shoutmon_(Jet_Sparrow).png" width="90" alt="Shoutmon (Jet Sparrow)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Shoutmon (Jet Sparrow)</h3>
+      <sub><b>Nivel:</b> Child</sub><br>
+      <sub><b>Tipo:</b> Enhancement</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Ice_Devimon.png" width="90" alt="Ice Devimon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Ice Devimon</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Fallen Angel</sub><br>
       <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Platinum_Numemon.png" width="90" alt="Platinum Numemon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Platinum Numemon</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Mollusk</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Bancho_Leomon(Burst_Mode).png" width="90" alt="Bancho Leomon(Burst Mode)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Bancho Leomon(Burst Mode)</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> ???</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Grademon.png" width="90" alt="Grademon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Grademon</h3>
+      <sub><b>Nivel:</b> Perfect</sub><br>
+      <sub><b>Tipo:</b> Warrior</sub><br>
       <sub><b>Atributo:</b> Vaccine</sub>
     </td>
   </tr>
