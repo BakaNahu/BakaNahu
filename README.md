@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Shoutmon_(Jet_Sparrow).png" width="90" alt="Shoutmon (Jet Sparrow)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Shoutmon (Jet Sparrow)</h3>
-      <sub><b>Nivel:</b> Child</sub><br>
-      <sub><b>Tipo:</b> Enhancement</sub><br>
-      <sub><b>Atributo:</b> Data</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Ice_Devimon.png" width="90" alt="Ice Devimon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Ice Devimon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Fallen Angel</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Ancient_Wisemon.png" width="90" alt="Ancient Wisemon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Ancient Wisemon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Ancient Mutation</sub><br>
       <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Grademon.png" width="90" alt="Grademon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Grademon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Gizmon(XT).png" width="90" alt="Gizmon(XT)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Gizmon(XT)</h3>
       <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Warrior</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
+      <sub><b>Tipo:</b> Unknown</sub><br>
+      <sub><b>Atributo:</b> Unknown</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Bio_Lotusmon.png" width="90" alt="Bio Lotusmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Bio Lotusmon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Fairy</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
 </table>
