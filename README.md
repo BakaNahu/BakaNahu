@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Umon.png" width="90" alt="Umon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Umon</h3>
-      <sub><b>Nivel:</b> ???</sub><br>
-      <sub><b>Tipo:</b> ???</sub><br>
-      <sub><b>Atributo:</b> ???</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Chocomon.png" width="90" alt="Chocomon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Chocomon</h3>
-      <sub><b>Nivel:</b> Baby II</sub><br>
-      <sub><b>Tipo:</b> Lesser</sub><br>
-      <sub><b>Atributo:</b> Free</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Black_Megalo_Growmon.png" width="90" alt="Black Megalo Growmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Black Megalo Growmon</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Bolgmon.png" width="90" alt="Bolgmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Bolgmon</h3>
+      <sub><b>Nivel:</b> Hybrid</sub><br>
       <sub><b>Tipo:</b> Cyborg</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
+      <sub><b>Atributo:</b> Variable</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Starmon_(X-Antibody).png" width="90" alt="Starmon (X-Antibody)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Starmon (X-Antibody)</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Mutation</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Prince_Mamemon.png" width="90" alt="Prince Mamemon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Prince Mamemon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Mutation</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
 </table>
