@@ -58,24 +58,24 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Bolgmon.png" width="90" alt="Bolgmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Bolgmon</h3>
-      <sub><b>Nivel:</b> Hybrid</sub><br>
-      <sub><b>Tipo:</b> Cyborg</sub><br>
-      <sub><b>Atributo:</b> Variable</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Starmon_(X-Antibody).png" width="90" alt="Starmon (X-Antibody)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Starmon (X-Antibody)</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Mutation</sub><br>
-      <sub><b>Atributo:</b> Data</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Prince_Mamemon.png" width="90" alt="Prince Mamemon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Prince Mamemon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Chaos_Piemon.png" width="90" alt="Chaos Piemon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Chaos Piemon</h3>
       <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Mutation</sub><br>
+      <sub><b>Tipo:</b> ???</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Gryzmon.png" width="90" alt="Gryzmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Gryzmon</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Beast</sub><br>
+      <sub><b>Atributo:</b> Vaccine</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Griffomon.png" width="90" alt="Griffomon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Griffomon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Mythical Beast</sub><br>
       <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
