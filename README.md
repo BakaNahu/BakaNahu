@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Mad_Leomon(Armed_Mode).png" width="90" alt="Mad Leomon(Armed Mode)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Mad Leomon(Armed Mode)</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Undead</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Metallife_Kuwagamon.png" width="90" alt="Metallife Kuwagamon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Metallife Kuwagamon</h3>
+      <sub><b>Nivel:</b> Perfect</sub><br>
+      <sub><b>Tipo:</b> Insect</sub><br>
       <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Bullmon.png" width="90" alt="Bullmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Bullmon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Mammal</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
+      <img src="https://digi-api.com/images/digimon/w/Darkdramon.png" width="90" alt="Darkdramon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Darkdramon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Cyborg</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Panjyamon_(X-Antibody).png" width="90" alt="Panjyamon (X-Antibody)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Panjyamon (X-Antibody)</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Beast Man</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
+      <img src="https://digi-api.com/images/digimon/w/Monochromon.png" width="90" alt="Monochromon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Monochromon</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Ankylosaur</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
 </table>
