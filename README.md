@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Metallife_Kuwagamon.png" width="90" alt="Metallife Kuwagamon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Metallife Kuwagamon</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Sukamon.png" width="90" alt="Sukamon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Sukamon</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Mutant</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Grandis_Kuwagamon.png" width="90" alt="Grandis Kuwagamon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Grandis Kuwagamon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
       <sub><b>Tipo:</b> Insect</sub><br>
       <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Darkdramon.png" width="90" alt="Darkdramon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Darkdramon</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Cyborg</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Hagurumon_(X-Antibody).png" width="90" alt="Hagurumon (X-Antibody)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Hagurumon (X-Antibody)</h3>
+      <sub><b>Nivel:</b> Child</sub><br>
+      <sub><b>Tipo:</b> Machine</sub><br>
       <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Monochromon.png" width="90" alt="Monochromon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Monochromon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Ankylosaur</sub><br>
-      <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
 </table>
