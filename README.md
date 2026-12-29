@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Woodmon.png" width="90" alt="Woodmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Woodmon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Plant</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Gururumon.png" width="90" alt="Gururumon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Gururumon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Beast</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Tankdramon.png" width="90" alt="Tankdramon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Tankdramon</h3>
+      <img src="https://digi-api.com/images/digimon/w/Mermaimon.png" width="90" alt="Mermaimon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Mermaimon</h3>
       <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Machine</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
+      <sub><b>Tipo:</b> Aquatic Beast Man</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Stingmon_(Black).png" width="90" alt="Stingmon (Black)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Stingmon (Black)</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Insect</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Shoutmon_SH.png" width="90" alt="Shoutmon SH"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Shoutmon SH</h3>
+      <sub><b>Nivel:</b> ???</sub><br>
+      <sub><b>Tipo:</b> ???</sub><br>
+      <sub><b>Atributo:</b> ???</sub>
     </td>
   </tr>
 </table>
