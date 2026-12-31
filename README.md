@@ -58,25 +58,25 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Lucemon(Satan_Mode).png" width="90" alt="Lucemon(Satan Mode)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Lucemon(Satan Mode)</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Demon God</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
+      <img src="https://digi-api.com/images/digimon/w/Sunmon.png" width="90" alt="Sunmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Sunmon</h3>
+      <sub><b>Nivel:</b> Baby II</sub><br>
+      <sub><b>Tipo:</b> Lesser</sub><br>
+      <sub><b>Atributo:</b> ???</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Mirage_Gaogamon(Burst_Mode).png" width="90" alt="Mirage Gaogamon(Burst Mode)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Mirage Gaogamon(Burst Mode)</h3>
-      <sub><b>Nivel:</b> Ultimate</sub><br>
-      <sub><b>Tipo:</b> Beast Knight</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Nefertimon_(X-Antibody).png" width="90" alt="Nefertimon (X-Antibody)"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Nefertimon (X-Antibody)</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Holy Beast</sub><br>
+      <sub><b>Atributo:</b> Vaccine</sub>
+    </td>
+    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
+      <img src="https://digi-api.com/images/digimon/w/Mikemon.png" width="90" alt="Mikemon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Mikemon</h3>
+      <sub><b>Nivel:</b> Adult</sub><br>
+      <sub><b>Tipo:</b> Beast</sub><br>
       <sub><b>Atributo:</b> Data</sub>
-    </td>
-    <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Mistymon.png" width="90" alt="Mistymon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Mistymon</h3>
-      <sub><b>Nivel:</b> Perfect</sub><br>
-      <sub><b>Tipo:</b> Magic Warrior</sub><br>
-      <sub><b>Atributo:</b> Virus</sub>
     </td>
   </tr>
 </table>
