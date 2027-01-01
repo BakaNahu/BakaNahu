@@ -58,24 +58,24 @@
 <table align="center">
   <tr>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Sunmon.png" width="90" alt="Sunmon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Sunmon</h3>
-      <sub><b>Nivel:</b> Baby II</sub><br>
-      <sub><b>Tipo:</b> Lesser</sub><br>
-      <sub><b>Atributo:</b> ???</sub>
+      <img src="https://digi-api.com/images/digimon/w/Bio_Lotusmon.png" width="90" alt="Bio Lotusmon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Bio Lotusmon</h3>
+      <sub><b>Nivel:</b> Ultimate</sub><br>
+      <sub><b>Tipo:</b> Fairy</sub><br>
+      <sub><b>Atributo:</b> Data</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Nefertimon_(X-Antibody).png" width="90" alt="Nefertimon (X-Antibody)"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Nefertimon (X-Antibody)</h3>
+      <img src="https://digi-api.com/images/digimon/w/Hyougamon.png" width="90" alt="Hyougamon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Hyougamon</h3>
       <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Holy Beast</sub><br>
-      <sub><b>Atributo:</b> Vaccine</sub>
+      <sub><b>Tipo:</b> Ice-Snow</sub><br>
+      <sub><b>Atributo:</b> Virus</sub>
     </td>
     <td align="center" width="160" style="border: 2px solid #ff7b00; background-color: #fff4e6; border-radius: 10px; padding: 10px;">
-      <img src="https://digi-api.com/images/digimon/w/Mikemon.png" width="90" alt="Mikemon"><br>
-      <h3 style="color: #cc6200; margin: 8px 0;">Mikemon</h3>
-      <sub><b>Nivel:</b> Adult</sub><br>
-      <sub><b>Tipo:</b> Beast</sub><br>
+      <img src="https://digi-api.com/images/digimon/w/Triceramon.png" width="90" alt="Triceramon"><br>
+      <h3 style="color: #cc6200; margin: 8px 0;">Triceramon</h3>
+      <sub><b>Nivel:</b> Perfect</sub><br>
+      <sub><b>Tipo:</b> Ceratopsian</sub><br>
       <sub><b>Atributo:</b> Data</sub>
     </td>
   </tr>
